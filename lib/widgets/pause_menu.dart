@@ -9,12 +9,12 @@ import '/widgets/main_menu.dart';
 import '/game/audio_manager.dart';
 import '/models/player_data.dart';
 
-// This represents the pause menu overlay.
+   
 class PauseMenu extends StatelessWidget {
-  // An unique identified for this overlay.
+     
   static const id = 'PauseMenu';
 
-  // Reference to parent game.
+     
   final DinoRun game;
 
   const PauseMenu(this.game, {super.key});

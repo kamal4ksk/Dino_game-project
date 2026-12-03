@@ -6,12 +6,12 @@ import '/widgets/hud.dart';
 import '/game/dino_run.dart';
 import '/widgets/settings_menu.dart';
 
-// This represents the main menu overlay.
+   
 class MainMenu extends StatelessWidget {
-  // An unique identified for this overlay.
+     
   static const id = 'MainMenu';
 
-  // Reference to parent game.
+     
   final DinoRun game;
 
   const MainMenu(this.game, {super.key});

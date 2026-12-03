@@ -9,13 +9,11 @@ import '/widgets/main_menu.dart';
 import '/models/player_data.dart';
 import '/game/audio_manager.dart';
 
-// This represents the game over overlay,
-// displayed with dino runs out of lives.
 class GameOverMenu extends StatelessWidget {
-  // An unique identified for this overlay.
+     
   static const id = 'GameOverMenu';
 
-  // Reference to parent game.
+     
   final DinoRun game;
 
   const GameOverMenu(this.game, {super.key});

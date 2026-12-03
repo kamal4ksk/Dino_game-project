@@ -8,12 +8,11 @@ import '/models/settings.dart';
 import '/widgets/main_menu.dart';
 import '/game/audio_manager.dart';
 
-// This represents the settings menu overlay.
+   
 class SettingsMenu extends StatelessWidget {
-  // An unique identified for this overlay.
+     
   static const id = 'SettingsMenu';
 
-  // Reference to parent game.
   final DinoRun game;
 
   const SettingsMenu(this.game, {super.key});
